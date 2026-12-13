@@ -10,19 +10,19 @@
 		<Title>RueI</Title>
 		<Copyright>CC0 1.0</Copyright>
 		<Description>universal hint framework for scp:sl</Description>
-		<RepositoryUrl>https://github.com/Ruemena/RueI</RepositoryUrl>
-		<PackageProjectUrl>https://github.com/Ruemena/RueI</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/pinzis/RueI</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/pinzis/RueI</PackageProjectUrl>
 		<PackageTags>scpsl;hints;scp;exiled;labapi</PackageTags>
-		<PackageVersion>3.1.2</PackageVersion>
-		<Version>3.1.2</Version>
+		<PackageVersion>3.1.3-beta.1</PackageVersion>
+		<Version>3.1.3-beta.1</Version>
 		<AssemblyVersion>3.1.2</AssemblyVersion> <!--only update for breaking changes-->
-		<FileVersion>3.1.2</FileVersion>
+		<FileVersion>3.1.3</FileVersion>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageLicenseFile>LICENSE</PackageLicenseFile>
 		<PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-		<PackageReleaseNotes>fix tags causing crashes</PackageReleaseNotes>
+		<PackageReleaseNotes>Update game assembly references for current SCP:SL and LabAPI.</PackageReleaseNotes>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
@@ -34,12 +34,13 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Lib.Harmony" Version="2.2.2" />
-		<PackageReference Include="Northwood.LabAPI" Version="1.1.1" />
+		<PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.1" />
 		<PackageReference Include="StyleCop.Analyzers.Unstable" Version="1.2.0.556">
 		  <PrivateAssets>all</PrivateAssets>
 		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 		<Reference Include="Assembly-CSharp"><HintPath>$(SL_REFERENCES)/Assembly-CSharp.dll</HintPath></Reference>
+		<Reference Include="Northwood.SCPSL"><HintPath>$(SL_REFERENCES)/Northwood.SCPSL-Publicized.dll</HintPath></Reference>
 		<Reference Include="Assembly-CSharp-firstpass"><HintPath>$(SL_REFERENCES)/Assembly-CSharp-firstpass.dll</HintPath></Reference>
 		<Reference Include="Mirror"><HintPath>$(SL_REFERENCES)/Mirror.dll</HintPath></Reference>
 		<Reference Include="NorthwoodLib"><HintPath>$(SL_REFERENCES)/NorthwoodLib.dll</HintPath></Reference>
